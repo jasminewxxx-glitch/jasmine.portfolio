@@ -74,9 +74,8 @@ function showSuzhouOutcome(style){
   $('suzhouOutcomeTitle').textContent=outcome.title;
   $('suzhouOutcomeText').textContent=outcome.text;
   const image=$('suzhouOutcomeImage');
-  image.src='suzhou/'+outcome.image+'.webp';
+  image.src=suzhouOutcomePhotos[outcome.image];
   image.alt=outcome.alt;
-  $('suzhouOutcomeFull').href=image.src;
   $('suzhouOutcomeDialog').showModal();
 }
 
