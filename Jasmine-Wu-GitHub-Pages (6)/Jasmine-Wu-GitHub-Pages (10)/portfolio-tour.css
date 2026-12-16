@@ -1,0 +1,310 @@
+.carousel-view-count{position:absolute;z-index:6;right:6.5%;bottom:8%;padding:.5em .9em;border:1px solid #b77b91;border-radius:999px;background:#fff1df;color:#65334c;font:600 clamp(12px,1.35cqw,18px)/1.15 Georgia,serif}
+.ck-exhibit {
+  height:100%;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  padding:10% 5.5% 4%;
+  background:#141414;
+  color:#f5f4ef;
+  container-type:inline-size;
+}
+.ck-intro {
+  display:flex;
+  align-items:flex-end;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:.35em 1em;
+  border-bottom:1px solid #484845;
+  padding-bottom:2%;
+  margin-bottom:2.5%;
+  font-family:system-ui,sans-serif;
+}
+.ck-intro h1 {
+  margin:0;
+  font-size:clamp(24px,10cqw,118px);
+  font-weight:500;
+  line-height:.94;
+  letter-spacing:-.075em;
+}
+.ck-context {
+  color:#cccac4;
+  font-size:clamp(10px,1.55cqw,17px);
+  line-height:1.35;
+}
+.ck-context p {margin:0}
+.ck-campaign-media {
+  display:grid;
+  grid-template-columns:minmax(0,3.1fr) minmax(0,1fr);
+  gap:1.6%;
+}
+.ck-campaign-sidebar {
+  display:grid;
+  grid-template-rows:minmax(0,1fr) auto;
+  gap:3%;
+  min-height:0;
+}
+.ck-photo {
+  display:block;
+  min-width:0;
+  min-height:0;
+  overflow:hidden;
+  background:#1e1e1e;
+}
+.ck-photo-landscape {aspect-ratio:3/2}
+.ck-photo-portrait {justify-self:end;aspect-ratio:2/3;max-width:100%}
+.ck-photo img {display:block;width:100%;height:100%;object-fit:contain}
+.ck-film-trigger {
+  display:grid;
+  grid-template-columns:24% minmax(0,1fr) auto;
+  align-items:center;
+  gap:8%;
+  width:100%;
+  padding:0 7% 0 0;
+  border:1px solid #51514c;
+  border-radius:0;
+  overflow:hidden;
+  background:#242424;
+  color:#fff;
+  cursor:pointer;
+  text-align:left;
+}
+.ck-film-cover {display:block;width:100%;aspect-ratio:1;object-fit:cover;filter:grayscale(1)}
+.ck-film-trigger:hover,.ck-film-trigger:focus-visible {background:#343434}
+.ck-photo:focus-visible,.ck-film-trigger:focus-visible {outline:2px solid #fff;outline-offset:2px}
+.ck-film-label,.ck-film-play {font:600 clamp(10px,1.65cqw,17px)/1.2 system-ui,sans-serif}
+.ck-film {display:block;width:100%;max-height:100%;object-fit:contain}
+.ck-film-dialog{width:min(94vw,440px);padding:.65rem;background:#151515;color:#fff;border-color:#434343}
+.ck-film-dialog::backdrop{background:#121212c9}
+.ck-film-header{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:0 0 .55rem;font-size:.9rem}
+.ck-film-close{padding:.45em .7em;background:white;color:#161616;border:0;border-radius:5px;cursor:pointer}
+.ck-film-dialog .ck-film{height:min(74dvh,670px)}
+@container (max-width:390px) {
+  .ck-film-trigger {grid-template-columns:minmax(0,1fr) auto;padding:12% 8%;gap:4%}
+  .ck-film-cover {display:none}
+  .ck-film-play {font-size:8px}
+}
+
+.nobiio-exhibit {
+  height:100%;
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);
+  gap:4%;
+  align-items:center;
+  padding:11% 9% 7% 8%;
+  background:linear-gradient(120deg,#fffaf1 0 55%,#f8e4ec 55% 100%);
+  color:#260900;
+  container-type:inline-size;
+  font-family:system-ui,sans-serif;
+}
+.nobiio-intro h1 {margin:0;font-size:clamp(32px,16cqw,174px);letter-spacing:-.1em;line-height:.88;font-weight:800}
+.nobiio-role {margin:.8em 0 1.35em;font-size:clamp(11px,2.5cqw,28px);font-weight:550}
+.nobiio-link {display:inline-block;padding:.56em .95em;border:1px solid #260900;border-radius:999px;background:#fc97cf;color:#260900;font-size:clamp(10px,1.65cqw,18px);font-weight:650;text-decoration:none}
+.nobiio-link:hover,.nobiio-link:focus-visible {background:#ffeb99}
+.nobiio-reference {justify-self:center;width:76%;margin:0}
+.nobiio-stack {
+  position:relative;
+  display:block;
+  width:100%;
+  aspect-ratio:4/5.5;
+  padding:0;
+  border:0;
+  background:transparent;
+  cursor:pointer;
+  isolation:isolate;
+}
+.nobiio-stack:focus-visible {outline:2px solid #260900;outline-offset:6px}
+.nobiio-photo-card {
+  position:absolute;
+  inset:0;
+  display:block;
+  padding:3% 3% 9%;
+  background:#fffaf1;
+  box-shadow:0 .4em 1em #471d2038;
+  transition:transform .35s ease;
+  pointer-events:none;
+}
+.nobiio-photo-card img {display:block;width:100%;height:100%;object-fit:cover}
+.nobiio-photo-card[data-layer="0"] {z-index:3;transform:rotate(-5deg)}
+.nobiio-photo-card[data-layer="1"] {z-index:2;transform:translate(13%,4%) rotate(11deg) scale(.94)}
+.nobiio-photo-card[data-layer="2"] {z-index:1;transform:translate(-11%,6%) rotate(-14deg) scale(.89);background:#ffeb99}
+.nobiio-stack:hover .nobiio-photo-card[data-layer="0"] {transform:translateY(-2%) rotate(-3deg)}
+.nobiio-stack-caption {display:flex;justify-content:space-between;flex-wrap:wrap;gap:.25em .7em;margin-top:12%;color:#5c422d;font-size:clamp(9px,1.25cqw,15px)}
+.nobiio-stack-status {font-weight:650}
+@media(prefers-reduced-motion:reduce){.nobiio-photo-card{transition:none}}
+.nobiio-links {display:flex;align-items:center;flex-wrap:wrap;gap:.4em}
+.nobiio-instagram {display:inline-grid;place-items:center;padding:.55em;min-width:28px;min-height:28px}
+.nobiio-instagram svg {width:1.05em;height:1.05em}
+.nobiio-stack {width:86%;margin-inline:auto}
+.nobiio-photo-card:not([data-layer="0"],[data-layer="1"],[data-layer="2"]) {visibility:hidden}
+.nobiio-stack-caption {display:grid;gap:.4em;margin-top:9%;text-align:center}
+.nobiio-photo-controls {display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:.4em}
+.nobiio-photo-control {padding:.25em .55em;border:1px solid #795444;border-radius:999px;background:#fffaf1;color:#260900;text-decoration:none;font:inherit;cursor:pointer}
+.nobiio-photo-control:hover,.nobiio-photo-control:focus-visible {background:#ffeb99}
+.nobiio-thumbnails {display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3%}
+.nobiio-thumbnail {min-width:0;aspect-ratio:1;padding:1px;border:1px solid transparent;border-radius:4px;background:transparent;cursor:pointer}
+.nobiio-thumbnail img {display:block;width:100%;height:100%;border-radius:2px;object-fit:cover}
+.nobiio-thumbnail[aria-pressed="true"],.nobiio-thumbnail:focus-visible {border-color:#260900;background:#ffeb99}
+.nobiio-image-credit {font-size:.9em}
+.nobiio-mini-profile {
+  width:min(100%,340px);
+  margin-top:clamp(8px,2.5cqw,28px);
+  padding:clamp(5px,1cqw,12px);
+  border:1px solid #dac5b1;
+  border-radius:clamp(8px,2cqw,24px);
+  background:#fffaf1;
+  box-shadow:0 .25em .65em #471d2014;
+}
+.nobiio-mini-header {
+  display:flex;
+  align-items:baseline;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:.2em .6em;
+  margin-bottom:.55em;
+  font-size:clamp(9px,1.35cqw,15px);
+}
+.nobiio-mini-header a {color:#260900;font-weight:750}
+.nobiio-mini-header span {color:#5c422d}
+.nobiio-mini-feed {
+  height:clamp(80px,22cqw,255px);
+  overflow-x:hidden;
+  overflow-y:auto;
+  overscroll-behavior-y:contain;
+  scrollbar-color:#9b6a54 #eee5d4;
+  scrollbar-width:thin;
+  touch-action:pan-y;
+  background:#fff;
+  border-radius:6px;
+}
+.nobiio-embed-viewport {container-type:inline-size}
+.nobiio-instagram-frame {
+  display:block;
+  width:max(332px,calc(100cqw / .7));
+  height:520px;
+  border:0;
+  zoom:.7;
+}
+@container (max-width:245px) {
+  .nobiio-instagram-frame {width:max(332px,calc(100cqw / .55));zoom:.55}
+}
+@container (max-width:185px) {
+  .nobiio-instagram-frame {width:max(332px,calc(100cqw / .42));zoom:.42}
+}
+@container (max-width:143px) {
+  .nobiio-instagram-frame {width:max(332px,calc(100cqw / .32));zoom:.32}
+}
+#board:has(.nobiio-mini-feed) {touch-action:pan-y}
+.nobiio-mini-feed:focus-visible {outline:2px solid #260900;outline-offset:-2px}
+.portfolio-finale {
+  height:100%;display:grid;align-items:center;grid-template-columns:1.15fr 1fr;gap:7%;
+  padding:12% 8% 7%;container-type:inline-size;
+  color:#54283f;background:linear-gradient(115deg,#fff1df 52%,#f5dce1 52%);
+  font:400 clamp(9px,2.1cqw,24px)/1.35 Georgia,serif;
+}
+.portfolio-finale {grid-template-columns:1.5fr .85fr;gap:6%;padding:11% 8% 6%}
+.portfolio-finale-farewell {margin:0;text-align:center}
+.portfolio-finale-avatar {
+  display:grid;width:min(75%,240px);margin:0 auto .45em;aspect-ratio:5/8;
+  transform-origin:50% 86%;animation:finale-bow 1.65s .35s ease-in-out both;
+}
+.portfolio-finale-avatar img {grid-area:1/1;width:100%;height:100%;object-fit:contain}
+.finale-pose-down {animation:finale-bow-pose 1.65s .35s ease-in-out both}
+.portfolio-finale-farewell figcaption {font-weight:700;line-height:1.2;margin-bottom:.4em}
+@keyframes finale-bow {
+  0%,100% {transform:perspective(600px) rotateX(0)}
+  42%,62% {transform:perspective(600px) rotateX(32deg) rotateZ(5deg) translateY(6%)}
+}
+@keyframes finale-bow-pose {
+  0%,18%,85%,100% {opacity:0}
+  40%,63% {opacity:1}
+}
+@media(prefers-reduced-motion:reduce) {
+  .portfolio-finale-avatar {animation:none}
+  .finale-pose-down {display:none}
+}
+
+.portfolio-finale {
+  position:relative;
+  isolation:isolate;
+  color:#5c2e45;
+  background:linear-gradient(#fff1df52,#f3c8d04d),url('cover-paper.webp?v=1') center/cover no-repeat,#f6c6cf;
+}
+.portfolio-finale::before,.portfolio-finale::after {
+  content:"";
+  position:absolute;
+  z-index:-1;
+  inset:0 auto 0 0;
+  width:6.5%;
+  pointer-events:none;
+  background:repeating-linear-gradient(90deg,#4a1428 0%,#9e405b 23%,#7b2944 42%,#5d1c35 58%);
+  box-shadow:0 0 1.2em #67304447;
+  clip-path:polygon(0 0,100% 0,68% 40%,78% 65%,100% 100%,0 100%);
+}
+.portfolio-finale::after {left:auto;right:0;transform:scaleX(-1)}
+.portfolio-finale-portrait {
+  position:relative;
+  width:min(90%,258px);
+  margin:0 auto .45em;
+  aspect-ratio:460/560;
+}
+.portfolio-finale-portrait .portfolio-finale-tracking {
+  inset:0;width:100%;height:100%;transform:none;
+  animation:finale-tracking-reveal 2s step-end both;
+}
+.portfolio-finale-portrait .portfolio-finale-avatar {
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  margin:0;
+  aspect-ratio:auto;
+  pointer-events:none;
+  animation:finale-bow 1.65s .35s ease-in-out both,finale-bow-hide 2s step-end both;
+}
+.portfolio-finale-portrait .portfolio-finale-avatar img {object-fit:contain;width:74%;height:94.6%;align-self:end;justify-self:center;margin-bottom:3%}
+@keyframes finale-tracking-reveal {from{visibility:hidden}to{visibility:visible}}
+@keyframes finale-bow-hide {from{visibility:visible}to{visibility:hidden}}
+@media(prefers-reduced-motion:reduce) {
+  .portfolio-finale-portrait .portfolio-finale-tracking {animation:none}
+  .portfolio-finale-portrait .portfolio-finale-avatar {display:none}
+}
+
+
+.finale-message {align-self:center;text-align:center}
+.finale-thanks {margin:0;font:500 clamp(24px,8cqw,100px)/.99 Georgia,serif;letter-spacing:-.045em;text-wrap:balance}
+.finale-game-stars {display:flex;justify-content:center;gap:.55em;margin-top:.65em;color:#aa798e}
+.finale-game-stars .is-lit {color:#946125;text-shadow:0 0 .55em #ffd768;animation:finale-spark .4s ease-out both}
+.finale-game-status {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.finale-butterfly {
+  position:absolute;z-index:3;left:25%;top:23%;
+  width:clamp(35px,8cqw,92px);aspect-ratio:1;
+  display:grid;place-items:center;border:0;padding:0;
+  border-radius:50%;background:radial-gradient(#fff3cdda,transparent 68%);
+  cursor:pointer;transform:translate(-50%,-50%);transition:left .55s ease,top .55s ease;
+}
+.finale-butterfly svg {display:block;width:78%;height:auto;filter:drop-shadow(0 2px 3px #733f5c50)}
+.finale-butterfly .cover-butterfly-wings {animation:coverFlutter .52s ease-in-out infinite}
+.finale-butterfly:is(:hover,:focus-visible) {background:radial-gradient(#ffe1a2,transparent 73%)}
+.portfolio-finale[data-catches="1"] .finale-butterfly {left:59%;top:23%}
+.portfolio-finale[data-catches="2"] .finale-butterfly {left:45%;top:76%}
+.portfolio-finale[data-catches="3"] .finale-butterfly {left:83%;top:38%;cursor:default}
+.portfolio-finale[data-catches="3"] .cover-butterfly-wings {animation:none}
+.portfolio-finale.finale-rebow .portfolio-finale-avatar {animation-name:finale-celebrate,finale-celebrate-hide;animation-delay:.55s,.55s}
+.portfolio-finale.finale-rebow .finale-pose-down {animation-name:finale-celebrate-pose;animation-delay:.55s}
+.portfolio-finale.finale-rebow .portfolio-finale-tracking {animation:finale-celebrate-reveal 2.55s step-end both}
+@keyframes finale-celebrate {
+  0%,100% {transform:perspective(600px) rotateX(0)}
+  42%,62% {transform:perspective(600px) rotateX(32deg) rotateZ(5deg) translateY(6%)}
+}
+@keyframes finale-celebrate-hide {from{visibility:visible}to{visibility:hidden}}
+@keyframes finale-celebrate-reveal {from{visibility:hidden}to{visibility:visible}}
+@keyframes finale-celebrate-pose {
+  0%,18%,85%,100% {opacity:0}
+  40%,63% {opacity:1}
+}
+@keyframes finale-spark {0%{transform:scale(.65)}50%{transform:scale(1.35)}100%{transform:scale(1)}}
+@media(prefers-reduced-motion:reduce){
+  .finale-butterfly,.finale-butterfly .cover-butterfly-wings,.finale-game-stars .is-lit {animation:none;transition:none}
+  .portfolio-finale.finale-rebow .portfolio-finale-tracking {animation:none}
+}

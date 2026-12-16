@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Selected portfolio projects by Jasmine Wu.">
+<title>Jasmine Wu · Portfolio</title>
+<link rel="stylesheet" href="portfolio-style-122.css?v=3">
+<script src="cover.js?v=3" defer></script>
+<script src="carousel.js?v=19" defer></script>
+<script src="bridal.js?v=26" defer></script>
+<script src="text-layers.js?v=15" defer></script>
+<script src="greentopia-media.js?v=32" defer></script>
+<script src="unique-photos.js" defer></script>
+<script src="greentopia.js?v=57" defer></script>
+<script src="suzhou-media.js" defer></script>
+<script src="suzhou.js?v=64" defer></script>
+<script src="cover-avatar.js?v=7" defer></script>
+<script src="cover-menu.js?v=25" defer></script>
+<link rel="stylesheet" href="portfolio-tour.css?v=22">
+<script src="portfolio-tour.js?v=24" defer></script>
+<script src="portfolio-project.js?v=20261216" defer></script>
+<script src="portfolio-view.js?v=4" defer></script>
+<link rel="stylesheet" href="portfolio-view.css?v=4">
+</head>
+<body class="published-portfolio">
+<main id="previewDialog">
+  <h1 id="previewTitle" tabindex="-1"></h1>
+  <div id="previewViewport">
+    <div id="previewBoard" aria-label="Portfolio page">
+      <div class="carousel-return-wrap" hidden><button id="backCarousel" class="carousel-return" type="button">← Back to Carousel</button></div>
+    </div>
+  </div>
+</main>
+<dialog id="bubbleImageDialog" aria-labelledby="bubbleImageTitle">
+  <form method="dialog" class="bubble-image-head">
+    <strong id="bubbleImageTitle">Image</strong>
+    <button data-icon="close" autofocus>Close image</button>
+  </form>
+  <img id="bubbleImageFull" alt="">
+</dialog>
+
+<dialog id="greenStoryDialog" aria-labelledby="greenStoryTitle">
+  <form method="dialog" class="green-story-dialog-head">
+    <h2 id="greenStoryTitle"></h2><button data-icon="close" autofocus>Close</button>
+  </form>
+  <img id="greenStoryImage" alt="" hidden>
+  <p id="greenStoryText"></p>
+</dialog>
+<dialog id="greenGalleryDialog" aria-labelledby="greenGalleryTitle">
+  <form method="dialog" class="green-story-dialog-head">
+    <h2 id="greenGalleryTitle">Greentopia photo gallery</h2>
+    <button data-icon="close" autofocus>Close gallery</button>
+  </form>
+  <span id="greenGalleryUpload" hidden></span><input id="greenGalleryFiles" type="file" disabled hidden>
+  <p id="greenGalleryStatus" role="status" hidden></p>
+  <div id="greenGalleryGrid" role="group" aria-label="Rotating photos"></div>
+  <div id="greenGalleryNavigation">
+    <button type="button" id="greenGalleryPrevious">Previous</button>
+    <button type="button" id="greenGalleryRotate" aria-pressed="false">Play rotation</button>
+    <button type="button" id="greenGalleryNext">Next</button>
+  </div>
+  <figure id="greenGalleryCaption"></figure>
+</dialog>
+<dialog id="suzhouOutcomeDialog" aria-labelledby="suzhouOutcomeTitle">
+  <form method="dialog" class="green-story-dialog-head">
+    <h2 id="suzhouOutcomeTitle"></h2><button data-icon="close" autofocus>Close outcome</button>
+  </form>
+  <p id="suzhouOutcomeText"></p>
+  <a id="suzhouOutcomeFull" target="_blank" rel="noopener noreferrer" aria-label="Open the full-size design image"><img id="suzhouOutcomeImage" alt=""></a>
+</dialog>
+<dialog id="suzhouModelDialog" aria-labelledby="suzhouModelTitle">
+  <form method="dialog" class="green-story-dialog-head"><h2 id="suzhouModelTitle">Explore the Suzhou flagship in 3D</h2><button data-icon="close" autofocus>Close 3D view</button></form>
+  <p id="suzhouModelHelp">Choose an interior or view the garden. Drag to rotate, or use the arrow keys.</p>
+  <canvas id="suzhouModelCanvas" tabindex="0" aria-label="Rotatable Suzhou flagship concept model" aria-describedby="suzhouModelHelp"></canvas>
+  <div class="suzhou-model-controls"><button type="button" id="suzhouWalkMode" aria-pressed="false">Walk through in first person</button><button type="button" id="suzhouModelZoomOut">Zoom out</button><button type="button" id="suzhouModelZoomIn">Zoom in</button><button type="button" id="suzhouModelReset">Exterior overview</button><button type="button" id="suzhouModelFlagship">Flagship interior</button><button type="button" id="suzhouModelWorkshop">Embroidery workshop</button><button type="button" id="suzhouModelFront">Street level</button><button type="button" id="suzhouModelGarden">Garden overview</button><button type="button" id="suzhouModelDusk" aria-pressed="false">Dusk lighting</button></div>
+  <div id="suzhouWalkControls" class="suzhou-model-controls" hidden>
+    <button type="button" id="suzhouWalkCourtyard">Courtyard</button>
+    <button type="button" id="suzhouWalkFlagship">Enter flagship</button>
+    <button type="button" id="suzhouWalkWorkshop">Enter workshop</button>
+    <button type="button" id="suzhouWalkLeft">Look left</button>
+    <button type="button" id="suzhouWalkForward">Walk forward</button>
+    <button type="button" id="suzhouWalkBack">Walk back</button>
+    <button type="button" id="suzhouWalkRight">Look right</button>
+  </div>
+</dialog>
+<dialog id="azazieExhibitDialog" aria-labelledby="azazieExhibitTitle">
+  <form method="dialog" class="azazie-exhibit-close"><button autofocus>Close</button></form>
+  <div class="azazie-exhibit-detail">
+    <img id="azazieExhibitImage" alt="">
+    <div><h2 id="azazieExhibitTitle"></h2><p id="azazieExhibitCopy"></p>
+      <div class="azazie-exhibit-nav"><button type="button" id="azazieExhibitPrevious">Previous</button><button type="button" id="azazieExhibitNext">Next</button></div>
+    </div>
+  </div>
+</dialog>
+</body>
+</html>
