@@ -287,8 +287,7 @@ function paint(target,factor,editing) {
     const greenLink=layer.style==='green-website' && !editing;
     const suzhouPoster=layer.style==='suzhou-poster';
     const suzhouOutcome=Object.hasOwn(suzhouOutcomes,layer.style);
-    const greenStory=Number.isInteger(layer.greenStory) && !editing;
-    const textTag=greenLink || suzhouPoster?'a':actionable || greenStory || suzhouOutcome?'button':'div';
+    const textTag=greenLink || suzhouPoster?'a':actionable || suzhouOutcome?'button':'div';
     const content = layer.style
       ? element(textTag,'scene-text scene-'+layer.style)
       : thumbnail(asset);
@@ -317,12 +316,6 @@ function paint(target,factor,editing) {
       content.type='button';
       content.onpointerdown=event=>event.stopPropagation();
       content.onclick=()=>showSuzhouOutcome(layer.style);
-    }
-    if(greenStory){
-      content.type='button';
-      content.append(element('span','green-story-affordance','View story ↗'));
-      content.setAttribute('aria-label','View '+greentopiaStories[layer.greenStory].title.toLowerCase());
-      content.onclick=()=>openGreentopiaStory(layer,assets);
     }
     if (actionable) {
       content.type = 'button';
@@ -361,7 +354,6 @@ function paint(target,factor,editing) {
       instagram.innerHTML=icon('instagram');
       instagram.onpointerdown=event=>event.stopPropagation();
       item.append(instagram);
-      if(isGreentopiaInstagram) item.append(thumbnail(greentopiaInstagramGuide(),'greentopia-instagram-guide'));
     }
     if(layer.mediaFrame){
       item.classList.add('greentopia-media','greentopia-'+layer.mediaFrame);
@@ -412,6 +404,7 @@ function paint(target,factor,editing) {
     art.append(item);
   }
   if(hasGallery){
+    art.append(thumbnail(greentopiaInstagramGuide(),'greentopia-instagram-guide'));
     const controls=element('div','green-gallery-controls');
     controls.style.left=367*factor+'px';
     controls.style.top=873*factor+'px';

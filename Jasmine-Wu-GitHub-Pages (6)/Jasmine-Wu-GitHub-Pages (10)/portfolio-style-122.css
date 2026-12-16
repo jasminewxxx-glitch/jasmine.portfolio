@@ -349,7 +349,7 @@ a.scene-green-website{pointer-events:auto}
 .azazie-instagram{position:absolute;left:calc(100% + 5px);top:50%;transform:translateY(-50%);display:grid;place-items:center;width:clamp(22px,6cqw,36px);aspect-ratio:1;border:1px solid #fff1df;border-radius:50%;background:#702940;color:#fff1df;pointer-events:auto}
 .azazie-instagram svg{width:57%;height:57%}
 .azazie-instagram:is(:hover,:focus-visible){background:#95415c}
-.greentopia-instagram-guide{position:absolute;left:calc(100% + 9px + clamp(22px,90cqh,36px));bottom:-2px;width:clamp(23px,112cqh,48px);height:auto;pointer-events:none;object-fit:contain}
+.greentopia-instagram-guide{position:absolute;right:4.2%;top:88%;width:5.2%;height:auto;pointer-events:none;object-fit:contain}
 
 [class*="scene-suzhou-"]{color:#163f33;text-align:left}
 .scene-suzhou-kicker{font:650 calc(var(--text-scale,1)*min(4cqw,38cqh))/1.15 system-ui,sans-serif;letter-spacing:.16em;color:#4d6050}
